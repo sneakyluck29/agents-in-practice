@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "my-first-server": {
+      "command": "python3",
+      "args": [
+        "/ABSOLUTE/PATH/TO/agents-in-practice/09-first-mcp-server/mcp_server.py"
+      ]
+    }
+  }
+}
